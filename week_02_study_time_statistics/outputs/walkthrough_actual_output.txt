@@ -1,0 +1,25 @@
+Input file: walkthrough_study_data.csv
+Statistics:
+  count: 8
+  mean_study_hours: 2.8125
+  median_study_hours: 2.75
+  population_variance_ddof0: 1.55859375
+  sample_variance_ddof1: 1.78125
+  population_std_ddof0: 1.248436522214886
+  sample_std_ddof1: 1.334634781503914
+  dot_product_hours_marks: 1606.0
+  population_covariance: 18.640625
+  pearson_correlation: 0.9949972141058697
+Gradient descent (250 updates):
+  rate=0.01: initial_loss=0.50000000, final_loss=0.00824272
+  rate=0.1: initial_loss=0.50000000, final_loss=0.00499027
+  rate=0.5: initial_loss=0.50000000, final_loss=0.00499027
+Outlier comparison:
+  condition: largest study_hours replaced with 25.0
+  original_mean: 2.8125
+  outlier_mean: 5.3125
+  original_median: 2.75
+  outlier_median: 2.75
+  original_population_variance: 1.55859375
+  outlier_population_variance: 56.24609375
+Outputs: /mnt/data/week_02_study_time_statistics/outputs
