@@ -1,0 +1,2 @@
+count,mean_study_hours,median_study_hours,population_variance_ddof0,sample_variance_ddof1,population_std_ddof0,sample_std_ddof1,dot_product_hours_marks,population_covariance,pearson_correlation
+8,2.9375,2.75,2.21484375,2.53125,1.4882351124738322,1.590990257669732,1667.5,23.375,0.9864863741166215

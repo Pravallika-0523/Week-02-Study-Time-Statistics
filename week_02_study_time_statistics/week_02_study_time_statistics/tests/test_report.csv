@@ -1,0 +1,6 @@
+case_id,input,expected_behavior,actual_behavior,result
+N01_normal_8_values,8 paired synthetic observations,8 rows; mean/variance match hand calculation; correlation is between -1 and 1,mean=2.937500; population_variance=2.214844; r=0.986486,PASS
+B01_constant_vector,"study_hours=[5,5,5,5,5,5,5,5]","Correlation returns undefined (None), avoiding division by zero",correlation=None,PASS
+B02_unequal_lengths,"x=[1,2,3], y=[4,5]",Clear ValueError,ValueError: Paired lists must have equal length.,PASS
+B03_outlier,Replace largest study-hour value with 25,Mean and population variance rise; median changes less,mean 2.9375->5.3125; median 2.7500->2.7500; variance 2.2148->56.2461,PASS
+N02_first_gradient_step,rate=0.1; start intercept=slope=0,Recorded iteration-1 loss matches hand-derived first update,recorded=0.407550240200; hand=0.407550240200,PASS
